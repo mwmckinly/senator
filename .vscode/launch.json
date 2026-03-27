@@ -1,0 +1,52 @@
+{
+   // Use IntelliSense to learn about possible attributes.
+   // Hover to view descriptions of existing attributes.
+   // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+   "version": "0.2.0",
+   "configurations": [
+      {
+         "type": "java",
+         "name": "Tournament",
+         "request": "launch",
+         "mainClass": "Tournament",
+         "projectName": "senator_b9979fc7"
+      },
+      {
+         "type": "java",
+         "name": "Tournament",
+         "request": "launch",
+         "mainClass": "main.Tournament",
+         "projectName": "senator_b9979fc7"
+      },
+      {
+         "type": "java",
+         "name": "Current File",
+         "request": "launch",
+         "mainClass": "${file}"
+      },
+      {
+         "type": "java",
+         "name": "Java: CardTest",
+         "request": "launch",
+         "mainClass": "CardTest"
+      },
+      {
+         "type": "java",
+         "name": "Java: DeckTest",
+         "request": "launch",
+         "mainClass": "DeckTest"
+      },
+      {
+         "type": "java",
+         "name": "Java: HandTest",
+         "request": "launch",
+         "mainClass": "HandTest"
+      },
+      {
+         "type": "java",
+         "name": "Java: AITest",
+         "request": "launch",
+         "mainClass": "AITest"
+      }
+   ]
+}
